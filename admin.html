@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NAMMA ABLE | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">
+    <img src="./images/namma-able-logo.png" alt="NAMMA ABLE Logo">
+</a>
+            <a href="index.html" class="signup-btn">Back to Website</a>
+        </nav>
+    </header>
+
+    <main class="admin-section">
+
+        <div class="container">
+
+            <div class="admin-heading">
+                <span class="section-label">MANAGEMENT PANEL</span>
+                <h1>Admin <span>Dashboard</span></h1>
+                <p>Review and manage community resource submissions.</p>
+            </div>
+
+            <!-- DASHBOARD STATISTICS -->
+
+            <div class="admin-stats">
+
+                <div class="stat-card">
+                    <span>📦</span>
+                    <h3 id="total-submissions">0</h3>
+                    <p>Total Submissions</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>🎁</span>
+                    <h3 id="total-give">0</h3>
+                    <p>Resources Offered</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>🙋</span>
+                    <h3 id="total-need">0</h3>
+                    <p>Resource Requests</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>⏳</span>
+                    <h3 id="total-pending">0</h3>
+                    <p>Pending Review</p>
+                </div>
+
+            </div>
+
+            <!-- FILTER BUTTONS -->
+
+            <div class="admin-controls">
+
+                <h2>Manage Submissions</h2>
+
+                <div class="admin-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="give">Give</button>
+                    <button class="filter-btn" data-filter="need">Need</button>
+                    <button class="filter-btn" data-filter="Pending">Pending</button>
+                    <button class="filter-btn" data-filter="Approved">Approved</button>
+                    <button class="filter-btn" data-filter="Rejected">Rejected</button>
+                </div>
+
+            </div>
+
+            <!-- SEARCH SUBMISSIONS -->
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="Search by resource, name, category or location..."
+                >
+            </div>
+
+            <!-- SUBMISSIONS LIST -->
+
+            <div id="submission-list" class="submission-list">
+
+                <div class="empty-state">
+                    <span>📭</span>
+                    <h3>No submissions yet</h3>
+                    <p>New resource submissions will appear here.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>
